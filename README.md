@@ -3,7 +3,7 @@
 ##  Who I Am
 
 I'm **Abdur Rahman**, a 4th-year Software Engineering student at **Universiti Teknologi Malaysia** and a full-stack developer who refuses to do things halfway. I like building complete products end to end: the database that stores the data, the server logic that makes sense of it, and the interface people actually enjoy using.
-I've learned that a great app is like an iceberg: users only see the 10% on top, but I care just as much about the 90% underneath. I also believe every bug is just a feature that hasn't been explained properly yet (the bugs disagree, and so do my users, so I fix them anyway).
+I've learned that a great app is like an iceberg: users only see the 10% on top, but I care just as much about the 90% underneath. I also believe every bug is just a feature that hasn't been explained properly yet (the bugs disagree, and so do my users, so I fix them anyway.
 
 
 
