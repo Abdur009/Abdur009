@@ -33,42 +33,6 @@ I've learned that a great app is like an iceberg: users only see the 10% on top,
 
 <br/>
 
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🧠 Mental Health Literacy Hub</h3>
-      <p>A web app with self-assessment tools and guidance that helps students track and improve their mental well-being.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/Spring_MVC-6DB33F?style=flat-square&logo=spring&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      </p>
-      <a href="https://github.com/Abdur009/Mental-Health-Literacy-Hub">View project →</a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🏫 Campus Facilities Reservation</h3>
-      <p>A booking system for hostels and rooms where users find available spaces and make secure reservations.</p>
-      <p>
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      </p>
-      <a href="https://github.com/Abdur009/Campus-Facilities-Reservation-System-">View project →</a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>✅ Task Management System</h3>
-      <p>A task tracker with user authentication and real-time updates to keep work organized.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      </p>
-      <a href="https://github.com/Abdur009/task_management_system">View project →</a>
-    </td>
-  </tr>
-</table>
 
 <br/>
 
