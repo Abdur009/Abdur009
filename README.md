@@ -9,10 +9,6 @@ I've learned that a great app is like an iceberg: users only see the 10% on top,
 
 <div align="center">
 
-| 🎓 Education | 🎯 Focus | 💡 Approach |
-|:---:|:---:|:---:|
-| B.Sc. Software Engineering<br/>Universiti Teknologi Malaysia | Web applications<br/>Backend and databases | Clean code<br/>Real-world problems |
-
 </div>
 
 <br/>
