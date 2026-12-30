@@ -1,60 +1,27 @@
+## Hi, I'm Abdur Rahman
 
+4th-year Software Engineering student at **Universiti Teknologi Malaysia** and a full-stack developer. I build web applications end to end: the database, the server and the interface.
 
-##  Who I Am
+Currently a software engineering intern, working on a full-stack operations platform with Next.js, TypeScript and Supabase.
 
-I'm **Abdur Rahman**, a 4th-year Software Engineering student at **Universiti Teknologi Malaysia** and a full-stack developer who refuses to do things halfway. I like building complete products end to end: the database that stores the data, the server logic that makes sense of it, and the interface people actually enjoy using.
-I've learned that a great app is like an iceberg: users only see the 10% on top, but I care just as much about the 90% underneath. I also believe every bug is just a feature that hasn't been explained properly yet (the bugs disagree, and so do my users, so I fix them anyway.
+## Tech Stack
 
-
-
-<div align="center">
-
-</div>
-
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,java,spring,php&perline=9" />
 <br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,prisma,tailwind,git,github,vscode&perline=8" />
 
-## What I Work With
+## Projects
 
-<div align="center">
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Post-Graduate Supervision System](https://github.com/Abdur009/Post-Graduate-Supervision-System) | Thesis and research supervision for postgraduate students and supervisors | TypeScript, React, Node.js |
+| [Job Application Tracker](https://github.com/Abdur009/Job-Application-Tracker) | Tracks job applications and their progress | Next.js, Prisma, PostgreSQL, Tailwind |
+| [Mental Health Literacy Hub](https://github.com/Abdur009/Mental-Health-Literacy-Hub) | Self-assessment tools and guidance for student well-being | Java, Spring MVC, JSP, MySQL |
+| [Task Management System](https://github.com/Abdur009/task_management_system) | Task tracking with sign-in and live updates | React, Express, MySQL |
+| [Campus Facilities Reservation](https://github.com/Abdur009/Campus-Facilities-Reservation-System-) | Hostel and room booking for campus facilities | PHP, MySQL, JavaScript |
+| [QA Portfolio](https://github.com/Abdur009/QA-Portfolio) | Manual, performance and security testing of web applications | Testing and bug reporting |
 
-**Backend**
+## Contact
 
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,php&perline=5" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,js,html,css&perline=4" />
-
-**Database & Tools**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode&perline=5" />
-
-</div>
-
-<br/>
-
-
-<br/>
-
-## What I'm Up To
-
-- Writing clear documentatio for all my project
-- Strengthening my backend, database, and deployment skills
-- Building and shipping new full-stack features
-
-<br/>
-
-
-<br/>
-
-## Get In Touch
-
-<div align="center">
-
-Have a project, question or idea? I'd love to hear from you.
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdur-rahman-1875b52a0/)
-[![Email](https://img.shields.io/badge/Send_me_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdur2010080@gmail.com)
-
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdur-rahman-1875b52a0/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:abdur2010080@gmail.com)
